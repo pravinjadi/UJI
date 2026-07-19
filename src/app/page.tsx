@@ -28,7 +28,7 @@ export default function Home() {
         
         {/* Top Tagline (Reduced by 20%) */}
         <div className="text-white text-[10px] sm:text-xs tracking-[0.25em] uppercase font-semibold drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">
-          The Future of Digital Law
+          The Future of Law
         </div>
 
         {/* Central Bold Brand Typography (Reduced by 20%) */}
